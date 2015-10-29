@@ -1,1 +1,1 @@
-* Home
+* [Home](https://github.com/sudhan0707/javascript-examples/wiki)
